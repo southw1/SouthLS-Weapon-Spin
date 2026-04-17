@@ -1,2 +1,2 @@
-# SouthLS-Weapon-Spin
+SouthLS-Weapon-Spin
 guns
